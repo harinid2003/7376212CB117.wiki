@@ -47,6 +47,13 @@ Steps:
    ![Screenshot 2024-03-17 143303](https://github.com/harinid2003/7376212CB117/assets/106166069/650ba5fc-3222-4d92-b7d7-654e0e151ee9)
    
    ![Screenshot 2024-03-17 144054](https://github.com/harinid2003/7376212CB117/assets/106166069/ad3af2ce-4d23-4830-ad62-5419e70ece39)
+10) Created files called Dockerfile-old and Dockerfile.
+    
+    ![Screenshot 2024-03-17 160639](https://github.com/harinid2003/7376212CB117/assets/106166069/e694fadf-13b5-4b98-b551-22c3c2d765d9)
+    
+    ![Screenshot 2024-03-17 160648](https://github.com/harinid2003/7376212CB117/assets/106166069/2ca567ab-3545-461f-96e6-303a00b826ce)
+
+
 
 
 
