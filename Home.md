@@ -30,6 +30,9 @@ Steps:
 9) Created a file main.go in http-server directory and executed the code using postman.
    
    ![image](https://github.com/harinid2003/7376212CB117/assets/106166069/3fb9d4f1-1583-4d99-b03f-ac05d89913f2)
+   
+   ![image](https://github.com/harinid2003/7376212CB117/assets/106166069/ce2a0fe4-bc25-4e9c-8f27-f36f9790dbe7)
+
 
 
 
