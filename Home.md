@@ -27,6 +27,10 @@ Steps:
 8) I have created a directory called http-servers.
    
    ![Screenshot 2024-03-17 135443](https://github.com/harinid2003/7376212CB117/assets/106166069/8cc06e57-0310-4ee1-b547-74bf2cbb7e8b)
+9) Created a file main.go in http-server directory and executed the code using postman.
+   
+   ![image](https://github.com/harinid2003/7376212CB117/assets/106166069/3fb9d4f1-1583-4d99-b03f-ac05d89913f2)
+
 
 
 
