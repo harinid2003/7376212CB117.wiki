@@ -8,6 +8,11 @@ Steps:
    ![Screenshot 2024-03-17 112456](https://github.com/harinid2003/7376212CB117/assets/106166069/d5031c40-22c6-4ff0-a3f4-e1f82240820c)
 
 4) I have installed go language.
+   
+   ![Screenshot 2024-03-17 112858](https://github.com/harinid2003/7376212CB117/assets/106166069/3a5a5e84-b9a5-49db-9256-703cffaaed25)
+   
+   ![Screenshot 2024-03-17 112949](https://github.com/harinid2003/7376212CB117/assets/106166069/d6a49cb2-4e0b-481a-ab0c-63fafbbc9128)
+
 
 5) I have installed postman.
    
