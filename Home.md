@@ -24,6 +24,10 @@ Steps:
    ![Screenshot 2024-03-17 120716](https://github.com/harinid2003/7376212CB117/assets/106166069/71af033d-0861-43ae-aa2a-6b324120f670)
    
    ![Screenshot 2024-03-17 120706](https://github.com/harinid2003/7376212CB117/assets/106166069/edcd4d6f-b215-45ad-a798-9c02bb982d79)
+8) I have created a directory called http-servers.
+   
+   ![Screenshot 2024-03-17 135443](https://github.com/harinid2003/7376212CB117/assets/106166069/8cc06e57-0310-4ee1-b547-74bf2cbb7e8b)
+
 
 
 
