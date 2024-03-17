@@ -18,4 +18,5 @@ Steps:
 5) I have installed postman.
    
    ![Screenshot 2024-03-17 112347](https://github.com/harinid2003/7376212CB117/assets/106166069/faea9e89-2c5d-45f7-a381-520297d5783d)
+6) I have downloaded docker desktop.
 
