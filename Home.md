@@ -19,5 +19,12 @@ Steps:
    
    ![Screenshot 2024-03-17 112347](https://github.com/harinid2003/7376212CB117/assets/106166069/faea9e89-2c5d-45f7-a381-520297d5783d)
 6) I have downloaded docker desktop.
+7) I have printed hello world using Go language in vs code.
+   
+   ![Screenshot 2024-03-17 120716](https://github.com/harinid2003/7376212CB117/assets/106166069/71af033d-0861-43ae-aa2a-6b324120f670)
+   
+   ![Screenshot 2024-03-17 120706](https://github.com/harinid2003/7376212CB117/assets/106166069/edcd4d6f-b215-45ad-a798-9c02bb982d79)
+
+
 
 
