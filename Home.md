@@ -68,7 +68,8 @@ Steps:
     
     ![Screenshot 2024-03-17 170916](https://github.com/harinid2003/7376212CB117/assets/106166069/b1ac8bef-dc56-4b8e-960a-a17679ea35d5)
     
-    ![Screenshot 2024-03-17 170936](https://github.com/harinid2003/7376212CB117/assets/106166069/35986415-bc18-4598-b0c6-76f73486c56e)
+    ![image](https://github.com/harinid2003/7376212CB117/assets/106166069/072c0ff0-0c6e-4333-a45b-c52de23ac8f8)
+
 
 
 
